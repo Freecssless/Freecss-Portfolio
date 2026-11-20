@@ -500,7 +500,7 @@ export default function EditingStyles() {
   return (
     <section id="videos" data-scene="2" className="relative px-4 py-20 sm:px-6 md:py-28 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <SectionHeader index="02" label="Trabajos" title="Estilos de Edición" />
+        <SectionHeader index="01" label="Trabajos" title="Estilos de Edición" />
 
         {/* 16:9 works — on tablets the 3rd card sits centred on its own row */}
         <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">

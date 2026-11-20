@@ -16,10 +16,10 @@ export default function Home() {
       <Header />
       <Hero />
       <ScrollRuler start={0} />
-      <Clients />
       <EditingStyles />
       <QuoteCalculator />
       <ScrollRuler start={96} />
+      <Clients />
       <Testimonial />
       <Contact />
       <Footer />

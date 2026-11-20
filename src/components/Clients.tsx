@@ -34,7 +34,7 @@ export default function Clients() {
     >
       <div className="mx-auto max-w-6xl">
         <SectionHeader
-          index="01"
+          index="03"
           label="Clientes"
           title="Mis Clientes"
           description="Conoce mi trayectoria como editor de video. Me enorgullece impulsar a mis clientes a alcanzar sus objetivos y superar sus expectativas."

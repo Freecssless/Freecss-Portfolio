@@ -149,9 +149,9 @@ export default function Hero() {
 
       {/* Scroll hint */}
       <Link
-        href="#testimonials"
+        href="#videos"
         className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-dim transition-colors hover:text-foreground md:flex"
-        aria-label="Bajar a clientes"
+        aria-label="Bajar a trabajos"
       >
         Scroll
         <span className="relative block h-8 w-px overflow-hidden bg-line-2">

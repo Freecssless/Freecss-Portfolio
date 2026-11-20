@@ -132,7 +132,7 @@ export default function QuoteCalculator() {
     <section id="cotizar" data-scene="5" className="relative px-4 py-20 sm:px-6 md:py-28 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <SectionHeader
-          index="03"
+          index="02"
           label="Cotizar"
           title={
             <>

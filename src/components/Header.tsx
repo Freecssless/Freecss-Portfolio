@@ -7,9 +7,9 @@ import Roll from "./ui/Roll";
 
 const navItems = [
   { href: "#home", label: "Inicio" },
-  { href: "#testimonials", label: "Clientes" },
   { href: "#videos", label: "Trabajos" },
   { href: "#cotizar", label: "Cotizar" },
+  { href: "#testimonials", label: "Clientes" },
   { href: "#contact", label: "Contacto" },
 ];
 
