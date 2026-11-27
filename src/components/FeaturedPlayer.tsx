@@ -11,7 +11,7 @@ import { type YTPlayer, YT_HOST, loadYouTubeApi } from "./ui/youtube";
  * The API script is only downloaded when the user presses play.
  */
 
-const VIDEO_ID = "ck3W68KUsyg";
+const VIDEO_ID = "hUTj-9D7G2g";
 const WATCH_URL = `https://youtu.be/${VIDEO_ID}`;
 const THUMB = `https://i.ytimg.com/vi_webp/${VIDEO_ID}/maxresdefault.webp`;
 const FPS = 30;
